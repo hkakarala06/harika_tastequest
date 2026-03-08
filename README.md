@@ -1,4 +1,4 @@
-# Zoro Recipe Blog
+# Taste Quest
 
 A portfolio-ready recipe website built with **HTML5 and CSS only** for CSC 4370/6370. No JavaScript.
 
@@ -19,12 +19,41 @@ A portfolio-ready recipe website built with **HTML5 and CSS only** for CSC 4370/
 
 ## Animations & Transitions
 
-- **Hero entrance** – Fade/slide on load  
-- **Recipe card stagger** – Cards animate in with delays  
-- **Status pulse** – Recommendation badges pulse subtly  
-- **Card hover** – Lift (`translateY`) + image scale  
-- **Transitions** – 150–300ms on buttons, links, chips  
-- **Reduced motion** – `prefers-reduced-motion` support
+### Page Load / Entrance
+- **Hero** – Fade/slide + sequential reveal (title → subtitle → button)
+- **Section reveal** – Categories, Featured, Recommendation, Progress fade-in with staggered delays
+- **Section titles** – Fade/translateY reveal
+- **Recipe cards** – Staggered card entrance (up to 17+ cards with incremental delays)
+- **Recommendation cards** – Staggered entrance
+- **Progress cards & bars** – Entrance + animated bar fill (scaleX)
+- **Footer** – Fade-in
+
+### Interactions
+- **Nav links** – Animated underline on hover/focus
+- **Nav logo** – Scale on hover
+- **Category chips** – Bounce, scale, shadow on hover
+- **Buttons** – Lift on hover, press (scale 0.98) on active
+- **Recipe cards** – Lift + image zoom (1.1×) on hover
+- **Related cards** – Stagger entrance + image zoom on hover
+- **Tags/category filters** – Slide right on hover
+- **Instruction steps** – Step number glow/scale on row hover
+- **Ingredient list** – Subtle indent + background on row hover
+- **Form inputs** – Border glow + slight lift on focus
+
+### Continuous
+- **Status pulse** – Recommendation badges pulse subtly
+- **Hero background** – Slow Ken Burns zoom on hover (8s)
+
+### Recipe Detail Page
+- **Hero image** – Fade + scale reveal
+- **Instructions** – Staggered step entrance
+- **Related recipes** – Stagger + image zoom
+
+### Blog & Contact
+- **Blog header** – Section reveal
+- **About/contact** – Staggered content + form entrance
+
+All animations respect `prefers-reduced-motion: reduce`.
 
 ## Setup
 
@@ -59,6 +88,10 @@ zoro-receipe-blog/
     ├── bg-img/
     └── core-img/
 ```
+
+## AI Usage Disclosure
+
+*If applicable:* Any significant use of AI tools (code generation, content creation, design assistance) during this project has been disclosed in version control commit messages and/or team documentation per course requirements.
 
 ## Accessibility
 
