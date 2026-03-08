@@ -72,3 +72,7 @@ zoro-receipe-blog/
 - Design inspired by Simple-Recipes-HTML-CSS and recipe-blog-example
 - Images from TheMealDB (themealdb.com) and reference projects
 - Fonts: DM Serif Display, Outfit (Google Fonts)
+
+## License
+
+MIT License - see LICENSE file.
