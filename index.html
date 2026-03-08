@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Zoro Recipe Blog - Discover delicious recipes, cooking tips, and culinary inspiration" />
+    <title>Zoro Recipe Blog | Home</title>
+    <link rel="icon" href="favicon.ico" type="image/x-icon" />
+    <link rel="stylesheet" href="normalize.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.14.0/css/all.min.css" />
+    <link rel="stylesheet" href="main.css" />
+  </head>
+  <body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <header class="site-header">
+      <nav class="navbar" role="navigation" aria-label="Main navigation">
+        <div class="nav-center">
+          <div class="nav-header">
+            <a href="index.html" class="nav-logo">
+              <img src="logo.svg" alt="Zoro Recipe Blog" />
+            </a>
+          </div>
+          <input type="checkbox" id="nav-toggle" class="nav-toggle-input" aria-hidden="true" />
+          <label for="nav-toggle" class="nav-toggle-label" aria-label="Toggle menu">
+            <span class="nav-toggle-icon"></span>
+            <span class="nav-toggle-icon"></span>
+            <span class="nav-toggle-icon"></span>
+          </label>
+          <div class="nav-links">
+            <a href="index.html" class="nav-link active">Home</a>
+            <a href="elements.html" class="nav-link">Recipes</a>
+            <a href="receipe-post.html" class="nav-link">Recipe Detail</a>
+            <a href="blog-post.html" class="nav-link">Blog</a>
+            <a href="contact.html" class="nav-link btn-nav">Contact</a>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main-content" class="page">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-bg" style="background-image: url('https://www.themealdb.com/images/media/meals/tqtywx1468317395.jpg')"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <h1 id="hero-title" class="hero-title">Zoro Recipe Blog</h1>
+          <p class="hero-subtitle">Discover Delicious Recipes & Culinary Inspiration</p>
+          <a href="elements.html" class="btn btn-hero">Explore Recipes</a>
+        </div>
+      </section>
+
+      <section class="categories" aria-labelledby="categories-title">
+        <h2 id="categories-title" class="section-title">Browse by Category</h2>
+        <div class="category-chips">
+          <a href="elements.html#vegan" class="chip">Vegan</a>
+          <a href="elements.html#dessert" class="chip">Dessert</a>
+          <a href="elements.html#breakfast" class="chip">Breakfast</a>
+          <a href="elements.html#main" class="chip">Main Course</a>
+        </div>
+      </section>
+
+      <section class="featured" aria-labelledby="featured-title">
+        <h2 id="featured-title" class="section-title">Featured Recipes</h2>
+        <div class="recipe-grid recipe-stagger">
+          <article class="recipe-card">
+            <a href="receipe-post.html" class="recipe-card-link">
+              <div class="recipe-card-img-wrap">
+                <img src="https://www.themealdb.com/images/media/meals/tqtywx1468317395.jpg" alt="Chocolate Gateau - French Dessert" class="recipe-card-img" />
+              </div>
+              <div class="recipe-card-content">
+                <h3>Chocolate Gateau</h3>
+                <p class="recipe-meta">Prep: 45min | Cook: 55min</p>
+              </div>
+            </a>
+          </article>
+          <article class="recipe-card">
+            <a href="receipe-post.html" class="recipe-card-link">
+              <div class="recipe-card-img-wrap">
+                <img src="https://www.themealdb.com/images/media/meals/qxutws1486978099.jpg" alt="Vegan Chocolate Cake" class="recipe-card-img" />
+              </div>
+              <div class="recipe-card-content">
+                <h3>Vegan Chocolate Cake</h3>
+                <p class="recipe-meta">Prep: 30min | Cook: 45min</p>
+              </div>
+            </a>
+          </article>
+          <article class="recipe-card">
+            <a href="receipe-post.html" class="recipe-card-link">
+              <div class="recipe-card-img-wrap">
+                <img src="img/recipe-1.jpeg" alt="Carne Asada" class="recipe-card-img" />
+              </div>
+              <div class="recipe-card-content">
+                <h3>Carne Asada</h3>
+                <p class="recipe-meta">Prep: 15min | Cook: 15min</p>
+              </div>
+            </a>
+          </article>
+        </div>
+      </section>
+
+      <section class="recommendation-widget" aria-labelledby="rec-title">
+        <h2 id="rec-title" class="section-title">Suggested For You</h2>
+        <div class="rec-cards">
+          <article class="rec-card rec-pulse">
+            <div class="rec-badge">Popular</div>
+            <h4>Try Vegan Lasagna</h4>
+            <p>Based on your interest in plant-based recipes</p>
+            <a href="elements.html#vegan" class="btn btn-sm">View</a>
+          </article>
+          <article class="rec-card rec-pulse" style="animation-delay: 0.2s">
+            <div class="rec-badge">Trending</div>
+            <h4>Hot Chocolate Fudge</h4>
+            <p>Dessert lovers are trying this</p>
+            <a href="elements.html#dessert" class="btn btn-sm">View</a>
+          </article>
+        </div>
+      </section>
+
+      <section class="progress-dashboard" aria-labelledby="progress-title">
+        <h2 id="progress-title" class="section-title">Your Cooking Journey</h2>
+        <div class="progress-cards">
+          <div class="progress-card">
+            <span class="progress-icon" aria-hidden="true"><i class="fas fa-utensils"></i></span>
+            <h4>Recipes Explored</h4>
+            <p class="progress-value">12</p>
+            <div class="progress-bar"><span class="progress-fill" style="width: 60%"></span></div>
+          </div>
+          <div class="progress-card">
+            <span class="progress-icon" aria-hidden="true"><i class="fas fa-check-circle"></i></span>
+            <h4>Completed</h4>
+            <p class="progress-value">8</p>
+            <div class="progress-bar"><span class="progress-fill" style="width: 67%"></span></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>&copy; <span>2026</span> <strong>Zoro Recipe Blog</strong> | CSC 4370/6370 Project</p>
+    </footer>
+  </body>
+</html>
