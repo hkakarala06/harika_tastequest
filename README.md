@@ -30,17 +30,27 @@ A portfolio-ready recipe website built with **HTML5 and CSS only** for CSC 4370/
 
 ### Interactions
 - **Nav links** – Animated underline on hover/focus
-- **Nav logo** – Scale on hover
+- **Nav logo** – Scale on hover (idle pulse when not hovered)
 - **Category chips** – Bounce, scale, shadow on hover
 - **Buttons** – Lift on hover, press (scale 0.98) on active
-- **Recipe cards** – Lift + image zoom (1.1×) on hover
+- **Recipe cards** – Lift + 3D tilt + image zoom (1.1×) + overlay reveal on hover
 - **Related cards** – Stagger entrance + image zoom on hover
 - **Tags/category filters** – Slide right on hover
 - **Instruction steps** – Step number glow/scale on row hover
 - **Ingredient list** – Subtle indent + background on row hover
 - **Form inputs** – Border glow + slight lift on focus
 
-### Continuous
+### Continuous (Idle Motion)
+- **Hero content float** – Gentle up/down drift (6s loop)
+- **Hero title glow** – Subtle text-shadow pulse
+- **Hero overlay shimmer** – Opacity pulse
+- **Hero floating orbs** – Decorative circles drift (::before/::after)
+- **Category chips breathe** – Staggered scale pulse (4s)
+- **Nav logo idle** – Gentle scale pulse
+- **Explore Recipes button** – Glow ring pulse on hover
+- **Recipe cards** – 3D tilt (rotateX/Y) + "View Recipe" overlay slide-up on hover
+- **Progress icons** – Pulse + soft box-shadow
+- **Section titles** – Animated underline draw
 - **Status pulse** – Recommendation badges pulse subtly
 - **Hero background** – Slow Ken Burns zoom on hover (8s)
 
@@ -69,7 +79,7 @@ All animations respect `prefers-reduced-motion: reduce`.
 ## File Structure
 
 ```
-zoro-receipe-blog/
+Konda_TasteQuest/
 ├── index.html
 ├── elements.html
 ├── receipe-post.html
