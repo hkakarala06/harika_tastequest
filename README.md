@@ -29,7 +29,13 @@ A portfolio-ready recipe website built with **HTML5 and CSS only** for CSC 4370/
 ## Setup
 
 1. Open `index.html` in a browser, or  
-2. Serve with a local server (e.g. `python -m http.server` or `npx serve`)
+2. Serve with a local server:
+   ```bash
+   python -m http.server 8080
+   # or
+   npx serve
+   ```
+3. Visit `http://localhost:8080`
 
 ## File Structure
 
