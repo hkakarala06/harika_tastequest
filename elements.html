@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Browse all recipes - vegan, dessert, main course and more" />
+    <title>Recipes List | Zoro Recipe Blog</title>
+    <link rel="icon" href="favicon.ico" type="image/x-icon" />
+    <link rel="stylesheet" href="normalize.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.14.0/css/all.min.css" />
+    <link rel="stylesheet" href="main.css" />
+  </head>
+  <body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <header class="site-header">
+      <nav class="navbar" role="navigation" aria-label="Main navigation">
+        <div class="nav-center">
+          <div class="nav-header">
+            <a href="index.html" class="nav-logo">
+              <img src="logo.svg" alt="Zoro Recipe Blog" />
+            </a>
+          </div>
+          <input type="checkbox" id="nav-toggle" class="nav-toggle-input" aria-hidden="true" />
+          <label for="nav-toggle" class="nav-toggle-label" aria-label="Toggle menu">
+            <span class="nav-toggle-icon"></span>
+            <span class="nav-toggle-icon"></span>
+            <span class="nav-toggle-icon"></span>
+          </label>
+          <div class="nav-links">
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="elements.html" class="nav-link active">Recipes</a>
+            <a href="receipe-post.html" class="nav-link">Recipe Detail</a>
+            <a href="blog-post.html" class="nav-link">Blog</a>
+            <a href="contact.html" class="nav-link btn-nav">Contact</a>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main-content" class="page">
+      <section class="recipes-section" aria-labelledby="recipes-title">
+        <h1 id="recipes-title" class="page-title">All Recipes</h1>
+
+        <aside class="tags-sidebar" aria-label="Filter by category">
+          <h3>Categories</h3>
+          <nav class="tags-list">
+            <a href="#vegan">Vegan (3)</a>
+            <a href="#dessert">Dessert (2)</a>
+            <a href="#main">Main Course (4)</a>
+            <a href="#breakfast">Breakfast (2)</a>
+          </nav>
+        </aside>
+
+        <div class="recipes-grid recipe-stagger">
+          <article id="vegan" class="recipe-card">
+            <a href="receipe-post.html" class="recipe-card-link">
+              <div class="recipe-card-img-wrap">
+                <img src="https://www.themealdb.com/images/media/meals/qxutws1486978099.jpg" alt="Vegan Chocolate Cake" class="recipe-card-img" />
+              </div>
+              <div class="recipe-card-content">
+                <h3>Vegan Chocolate Cake</h3>
+                <p class="recipe-meta">Prep: 30min | Cook: 45min</p>
+              </div>
+            </a>
+          </article>
+          <article class="recipe-card">
+            <a href="receipe-post.html" class="recipe-card-link">
+              <div class="recipe-card-img-wrap">
+                <img src="https://www.themealdb.com/images/media/meals/1548772327.jpg" alt="Vegan Lasagna" class="recipe-card-img" />
+              </div>
+              <div class="recipe-card-content">
+                <h3>Vegan Lasagna</h3>
+                <p class="recipe-meta">Prep: 20min | Cook: 50min</p>
+              </div>
+            </a>
+          </article>
+          <article id="dessert" class="recipe-card">
+            <a href="receipe-post.html" class="recipe-card-link">
+              <div class="recipe-card-img-wrap">
+                <img src="https://www.themealdb.com/images/media/meals/tqtywx1468317395.jpg" alt="Chocolate Gateau" class="recipe-card-img" />
+              </div>
+              <div class="recipe-card-content">
+                <h3>Chocolate Gateau</h3>
+                <p class="recipe-meta">Prep: 45min | Cook: 55min</p>
+              </div>
+            </a>
+          </article>
+          <article class="recipe-card">
+            <a href="receipe-post.html" class="recipe-card-link">
+              <div class="recipe-card-img-wrap">
+                <img src="https://www.themealdb.com/images/media/meals/xrysxr1483568466.jpg" alt="Hot Chocolate Fudge" class="recipe-card-img" />
+              </div>
+              <div class="recipe-card-content">
+                <h3>Hot Chocolate Fudge</h3>
+                <p class="recipe-meta">Prep: 15min | Cook: 10min</p>
+              </div>
+            </a>
+          </article>
+          <article id="main" class="recipe-card">
+            <a href="receipe-post.html" class="recipe-card-link">
+              <div class="recipe-card-img-wrap">
+                <img src="img/recipe-1.jpeg" alt="Carne Asada" class="recipe-card-img" />
+              </div>
+              <div class="recipe-card-content">
+                <h3>Carne Asada</h3>
+                <p class="recipe-meta">Prep: 15min | Cook: 15min</p>
+              </div>
+            </a>
+          </article>
+          <article class="recipe-card">
+            <a href="receipe-post.html" class="recipe-card-link">
+              <div class="recipe-card-img-wrap">
+                <img src="img/recipe-2.jpeg" alt="Greek Ribs" class="recipe-card-img" />
+              </div>
+              <div class="recipe-card-content">
+                <h3>Greek Ribs</h3>
+                <p class="recipe-meta">Prep: 20min | Cook: 45min</p>
+              </div>
+            </a>
+          </article>
+          <article class="recipe-card">
+            <a href="receipe-post.html" class="recipe-card-link">
+              <div class="recipe-card-img-wrap">
+                <img src="img/recipe-3.jpeg" alt="Vegetable Soup" class="recipe-card-img" />
+              </div>
+              <div class="recipe-card-content">
+                <h3>Vegetable Soup</h3>
+                <p class="recipe-meta">Prep: 10min | Cook: 25min</p>
+              </div>
+            </a>
+          </article>
+          <article class="recipe-card">
+            <a href="receipe-post.html" class="recipe-card-link">
+              <div class="recipe-card-img-wrap">
+                <img src="img/recipe-4.jpeg" alt="Pumpkin Pie" class="recipe-card-img" />
+              </div>
+              <div class="recipe-card-content">
+                <h3>Pumpkin Pie</h3>
+                <p class="recipe-meta">Prep: 30min | Cook: 60min</p>
+              </div>
+            </a>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>&copy; <span>2026</span> <strong>Zoro Recipe Blog</strong> | CSC 4370/6370 Project</p>
+    </footer>
+  </body>
+</html>
