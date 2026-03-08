@@ -54,6 +54,13 @@ zoro-receipe-blog/
     └── core-img/
 ```
 
+## Accessibility
+
+- Skip-to-content link for keyboard users
+- Visible focus states on all interactive elements
+- `prefers-reduced-motion` media query support
+- Semantic HTML5 landmarks and heading hierarchy
+
 ## Credits
 
 - Design inspired by Simple-Recipes-HTML-CSS and recipe-blog-example
